@@ -1,0 +1,58 @@
+@startuml
+class Worker {
+~ double hourlyPayRate
++ double getHourlyPayRate()
++ void setHourlyPayRate(double)
+~ double calculateWeeklyPay(double)
+~ void displayWeeklyPay(double)
++ String toCSV()
++ String toXML()
++ String toJSON()
++ String toString()
+}
+
+
+class Person {
+~ String firstName
+~ String lastName
+~ String ID
+~ String title
+~ int birthYear
++ String getFirstName()
++ String getLastName()
++ String getID()
++ String getTitle()
++ int getBirthYear()
++ void setFirstName(String)
++ void setLastName(String)
++ void setTitle(String)
++ String fullName()
++ String formalName()
++ String getAge()
++ String getAge(int)
++ String toCSV()
++ String toXML()
++ String toJSON()
++ String toString()
++ boolean equals(Object)
+}
+
+
+class SalaryWorker {
+~ double annualSalary
++ double getAnnualSalary()
++ void setAnnualSalary(double)
++ String toCSV()
++ String toXML()
++ String toJSON()
++ String toString()
++ double calculateWeeklyPay(double)
++ void displayWeeklyPay(double)
+}
+
+
+
+
+Person <|-- Worker
+Worker <|-- SalaryWorker
+@enduml
